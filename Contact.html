@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+   <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Animation libraries -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/@hellouxpavel/cssanimation@latest/dist/cssanimation.min.css"
+      rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@hellouxpavel/cssanimation@latest/dist/cssanimation-utility.min.css"
+      rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+  <style>
+     
+    body {
+      margin: 0;
+      /* font-family: Arial, sans-serif; */
+      background: url("angkor.jpg") no-repeat center center/cover; /* background image */
+     
+    }
+    .contact-card {
+      max-width: 400px;
+      margin: 80px auto;
+      background: #9f9f9f65; /* pure white card */
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      color: #333;
+    }
+    .contact-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #FFD700;
+      margin-bottom: 15px;
+    }
+    .contact-card h2 {
+      margin-bottom: 20px;
+      font-size: 26px;
+      color: #222;
+    }
+    .contact-card a {
+      display: block;
+      margin: 10px 0;
+      padding: 12px;
+      text-decoration: none;
+      color: #007BFF;
+      font-size: 18px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+    
+    .icon {
+      margin-right: 8px;
+    } .table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+        * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+      
+        width: 100%;
+        min-height: 100vh;
+        background-color: #f4f4f4;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Footer Container */
+    .footer {
+        width: 100%;
+        background-color: #686868;
+        color: #ecf0f1;
+        padding: 40px 20px 20px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+    }
+
+    .footer-sections {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        width: 100%;
+        max-width: 1200px;
+    }
+
+    .footer-section {
+        flex: 1 1 220px;
+        margin: 15px;
+    }
+
+    /* Section Headings */
+    .footer h3 {
+        color: #2eccbc;
+        font-size: 1.1em;
+        font-weight: bold;
+        margin-bottom: 10px;
+        position: relative;
+    }
+
+    .footer h3::after {
+        content: '';
+        display: block;
+        width: 30px;
+        height: 2px;
+        background-color: #e3e7e5;
+        margin-top: 5px;
+        margin-bottom: 15px;
+    }
+
+    .footer p {
+        font-size: 0.9em;
+        line-height: 1.6;
+        margin-bottom: 15px;
+        color: #bdc3c7;
+    }
+
+    .footer ul {
+        list-style: none;
+        padding: 0;
+        margin-bottom: 20px;
+    }
+
+    .footer ul li {
+        margin-bottom: 10px;
+    }
+
+    .footer ul li a {
+        color: #bdc3c7;
+        text-decoration: none;
+        font-size: 0.9em;
+        transition: color 0.3s;
+    }
+
+    .footer ul li a:hover {
+        color: #2ecc71;
+    }
+
+    .contact-info li {
+        display: flex;
+        align-items: center;
+        font-size: 0.9em;
+        color: #bdc3c7;
+    }
+
+    .contact-info li i {
+        margin-right: 10px;
+        color: #2ecc71;
+        width: 18px;
+        text-align: center;
+    }
+
+    /* Social Links */
+    .social-links {
+        display: flex;
+        gap: 15px;
+        margin-top: 5px;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+    }
+
+    .social-links a {
+        color: #ecf0f1;
+        font-size: 1.3em;
+        transition: transform 0.3s, color 0.3s;
+    }
+
+    .social-links a:hover {
+        color: #2ecc71;
+        transform: scale(1.2);
+    }
+
+    .copyright {
+        text-align: center;
+        font-size: 0.8em;
+        color: #7f8c8d;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        width: 100%;
+        max-width: 1200px;
+    }
+
+    body {
+  font-family: "Noto Sans Khmer", "Lato", sans-serif;
+  color: #222;
+  background: #f8f9fa;
+}
+  </style>
+</head>
+<body>
+   <nav class="navigation">
+      <div class="containner-width nav-bar">
+        <div class="nav-left">
+          <i class="fas fa-bars hamburger"></i>
+          <ul class="list-nav nav-menu">
+            <li><a href="women.html">Women</a></li>
+            <li><a href="men.html">Men</a></li>
+            <li><a href="shoes.html">Shoes</a></li>
+            <li><a href="bag.html">Bags</a></li>
+            <li><a href="watch.html">Watch</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-center">
+          <a href="index.html"><img src="img/logo.jpg" alt="Zando" /></a>
+        </div>
+
+        <div class="nav-right">
+          <ul class="list-nav">
+            <li>
+              <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="search..." />
+              </div>
+            </li>
+            <li><a href="khmerpage.html"><img width="25px" src="img/cambodia.png" alt="" /></a></li>
+            <li><a href="index.html"><img width="25px" src="img/uk.png" alt="" /></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Slide Section -->
+    <section class="containner-width slide">
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="img/slide2.png" alt="Slide 1" />
+          </div>
+          <div class="swiper-slide">
+            <img src="img/slide1.png" alt="Slide 2" />
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+  
+  <div class="contact-card">
+    <!-- Replace "profile.jpg" with your real picture -->
+    <img src="img/pf.png" alt="Profile Picture">
+
+    <h2>📌 Visit Us</h2>
+
+    <a href="https://facebook.com/vannakheng2" target="_blank">
+      <span class="icon">📷</span> facebook.com/vannakheng2
+    </a>
+
+    <a href="https://t.me/vannakheng2" target="_blank">
+      <span class="icon">💬</span> Telegram: @vannakheng2
+    </a>
+
+    <a href="https://www.instagram.com/tourkork.phnompenh" target="_blank">
+      <span class="icon">🌐</span> Location: @tourkork.phnompenh
+    </a>
+  </div>
+  <footer class="footer">
+    <div class="footer-sections">
+        <div class="footer-section about">
+            <h3>អំពីយើង</h3>
+            <p>យើងខ្ញុំប្តេជ្ញាផ្តល់ជូននូវផលិតផលល្អបំផុតជាមួយនឹងសេវាកម្មអតិថិជនដ៏ល្អឥតខ្ចោះ។</p>
+        </div>
+
+        
+
+        <div class="footer-section contact">
+            <h3>ព័ត៌មានទំនាក់ទំនង</h3>
+            <ul class="contact-info">
+                <li><i class="fas fa-map-marker-alt"></i> រាជភ្នំពេញ , ប្រទេសកម្ពុជា</li>
+                <li><i class="fas fa-phone"></i> 0715035997</li>
+                <li><i class="fas fa-envelope"></i> info@etec cambodia.com</li>
+            </ul>
+        </div>
+
+        <div class="footer-section follow">
+            <h3>និស្សិត​សាកលវិទ្យាល័យ </h3>
+             <ul class="contact-info">
+                <li><i class="fas fa-map-marker-alt"></i> រាជភ្នំពេញ , ប្រទេសកម្ពុជា</li>
+                <li><i class=""></i>ឈ្មោះ៖ វណ្ណៈ គ័ងហេង</li>
+                <li><i class=""></i>ក្រុម៖ SW43</li>
+                <li><i class=""></i>ជុំនាន់៖ 23</li>
+                <li><i class=""></i>ឆ្នាំទី 1</li>
+                <li><i class=""></i>ឆមាសទី 2</li>
+                <li><i class=""></i>មុខវិជ្ជា៖ WB I</li>
+                <li><i class=""></i>បង្រៀនដោយលោកគ្រូ​ រី វិសាន</li>
+                <li><i class=""></i>គម្រោង៖ បច្ចេកវិទ្យា</li>
+                <li><i class="fas fa-envelope"></i> info@stec cambodia.com</li>
+            </ul>
+        </div>
+    </div>
+
+   
+
+</footer>
+   <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+
+      // Hamburger menu toggle
+      const hamburger = document.querySelector(".hamburger");
+      const navMenu = document.querySelector(".nav-menu");
+
+      hamburger.addEventListener("click", function () {
+        navMenu.classList.toggle("active");
+        hamburger.classList.toggle("fa-times");
+        hamburger.classList.toggle("fa-bars");
+      });
+
+      // Close menu when clicking outside
+      document.addEventListener("click", function(event) {
+        if (!navMenu.contains(event.target) && !hamburger.contains(event.target)) {
+          navMenu.classList.remove("active");
+          hamburger.classList.remove("fa-times");
+          hamburger.classList.add("fa-bars");
+        }
+      });
+
+      // Swiper for hero banner
+      var swiper = new Swiper(".mySwiper", {
+        spaceBetween: 30,
+        centeredSlides: true,
+        autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+      });
+    </script>
+</body>
+</html>
